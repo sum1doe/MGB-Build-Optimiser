@@ -1,0 +1,19 @@
++1 dmg.1
++1 dmg.2
+10x dmg.1
+10x dmg.2
+rnd dmg.1
+rnd dmg.2
+charger.1
+tier damage.1
+tier damage.2
+dmg comeback.1
+dmg stockpile.1
+combine 10.2
+100 dmg.1
+100 dmg.2
+ejector dmg.1
+guided dmg.1
+left.1
+right.1
+source.1

@@ -1,0 +1,19 @@
++1 dmg
+2x dmg
+10x dmg
+random dmg
+charger
+add projectile
+tier damage
+damage comeback
+damage stockpile
+combine 10
+criss cross
+guided dmg
+add 100 dmg
+ejector dmg
+sparse dmg
+clone
+left
+right
+empty
